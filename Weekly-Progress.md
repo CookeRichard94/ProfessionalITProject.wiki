@@ -30,15 +30,15 @@
 ## Week 4 (18/02/19)
 
 ### Tasks Completed:
--
+- Full, front and back end, architecture for application completed.
 
 ### Issues:
--
+- Lab computers lacked specific installments(Node), disabling ability to create new components for application
 
 ## Week 5 (25/02/19)
 
 ### Tasks Completed:
--
+- Initial wiki entries begun
 
 ### Issues:
 -
