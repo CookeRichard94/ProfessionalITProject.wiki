@@ -16,9 +16,13 @@ This repository was created for maintaining and enhancing a project assigned as 
 
 ### Technologies
 
-This application was developed using [Angular](https://angular.io/)technologies using a MEAN structure. For backend/server purposes, MLabs and Mongoose technologies where included.
+This application was developed using [Angular](https://angular.io/) technologies using a MEAN structure. For backend/server purposes, MLabs and Mongoose technologies where included.
 
-## Application
+## System Requirements
+
+To run this application must have installed the latest version of [Node.js](https://nodejs.org/en/) and must run the following line 'npm install --save @angular/material @angular/cdk @angular/animations' on the command line when they are within the project folder.
+
+
 
 
 
