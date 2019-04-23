@@ -16,7 +16,7 @@ This repository was created for maintaining and enhancing a project assigned as 
 
 ### Technologies
 
-This application was developed using [Angular](https://angular.io/) technologies using a MEAN structure. For backend/server purposes, MLabs and Mongoose technologies where included.
+This application was developed using [Angular](https://angular.io/) technologies using a MEAN structure. For back end/server purposes, MLabs and Mongoose technologies where included. It was decided that these technologies would be used as it was determined that they would most appropriately suit the requirements that would be needed to complete the application main methods, along with the previous experience of the Angular materials we acquired in previous modules allowing us to begin work on the application earlier than if a new platform for the application would be used.
 
 ## System Requirements
 
