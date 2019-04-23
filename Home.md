@@ -2,6 +2,8 @@
 
 This repository was created for maintaining and enhancing a project assigned as part of the "Professional Practice in IT" module, which is in turn part of the curriculum for the 3rd year of the "Computing in Software Development" course taught at the Galway-Mayo Institute of Technology(GMIT).
 
+The application in question is designed to be a holiday-destination application. The application is to have two main features, for reviewing previous destinations that the user(you) has visited, or for adding possible upcoming destinations to the users schedule. The user will be able to view listings of both their reviews and their possible upcoming journeys while also having the ability to add more, to update these listings or to even possibly delete them.
+
 ### Contributors
 
 **Name**: Richard Cooke  
