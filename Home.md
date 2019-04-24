@@ -22,7 +22,7 @@ This application was developed using [Angular](https://angular.io/) technologies
 
 ## System Requirements
 
-To run this application must have installed the latest version of [Node.js](https://nodejs.org/en/) and must run the following line 'npm install --save @angular/material @angular/cdk @angular/animations' on the command line when they are within the project folder.
+To run this application must have installed the latest version of [Node.js](https://nodejs.org/en/) and must run the following line `npm install --save @angular/material @angular/cdk @angular/animations` on the command line when they are within the project folder.
 
 
 
