@@ -10,6 +10,8 @@
 
 **Actual Result**: New review item added as specified
 
+### Test Passed ✔
+
 ## Test Case 2: Test Update Review
 
 1. Open application
@@ -23,6 +25,8 @@
 
 **Actual Result**: Updated review item added as specified
 
+### Test Passed ✔
+
 ## Test Case 3: Test Delete Review
 
 1. Open application
@@ -33,6 +37,8 @@
 **Expected Result**: Specified item is no longer available in review List page
 
 **Actual Result**: Specified item is no longer available in review List page
+
+### Test Passed ✔
 
 ## Test Case 4: Test Add Upcoming
 
@@ -46,6 +52,8 @@
 
 **Actual Result**: New upcoming item added as specified
 
+### Test Passed ✔
+
 ## Test Case 5: Test Update Upcoming
 
 1. Open application
@@ -58,6 +66,8 @@
 **Expected Result**: Specified item updated as expected
 
 **Actual Result**: Specified item updated as expected
+
+### Test Passed ✔
  
 ## Test Case 6: Test Delete Upcoming
 
@@ -69,3 +79,5 @@
 **Expected Result**: Specified item no longer available in upcoming list page
 
 **Actual Result**: Specified item no longer available in upcoming list page
+
+### Test Passed ✔
