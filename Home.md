@@ -27,6 +27,8 @@ To run this application must have installed the latest version of [Node.js](http
 ## Link to Screencast
 https://youtu.be/-56uBLOpy0c
 
+## Link to Presentation
+https://docs.google.com/presentation/d/1CKd9eFHSu5Pe6_WpOUpQQJ44tFbsak5blRfh8_R7EZU/edit?usp=sharing
 
 
 
